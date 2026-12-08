@@ -1,6 +1,9 @@
 name: Update patch notes page
 
 on:
+  push:                       # your own pushes of page/build changes publish right away
+    branches: [main]
+    paths: ["build/**", "docs/**", "data/**", ".github/workflows/**"]
   schedule:
     - cron: "17 */3 * * *"   # every 3 hours (UTC), at :17 to avoid the busy top of the hour
   workflow_dispatch:          # "Run workflow" button on the Actions tab
@@ -66,14 +69,14 @@ jobs:
           fi
 
       - name: Publish to GitHub Pages
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
         uses: actions/configure-pages@v5
 
-      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+      - if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
 
       - id: deploy
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
         uses: actions/deploy-pages@v4
