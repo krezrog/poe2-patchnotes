@@ -9,6 +9,10 @@ on:
         description: "Rebuild even if nothing changed"
         type: boolean
         default: false
+      test_alert:
+        description: "Send a test message to Discord/Telegram"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # commit the rebuilt page and caches
@@ -39,8 +43,11 @@ jobs:
       - name: Build page
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # optional
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}     # optional
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}         # optional
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}       # optional
           SITE_URL: ${{ vars.SITE_URL }}                            # optional, else <user>.github.io/<repo>
+          TEST_ALERT: ${{ inputs.test_alert && '1' || '' }}
         run: python build/build.py ${{ inputs.force && '--force' || '' }}
 
       - name: Commit if the page changed

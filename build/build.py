@@ -65,6 +65,34 @@ post = {'data': dict(main, content=doc)}
 digest = hashlib.sha1(json.dumps(doc, sort_keys=True).encode('utf-8')).hexdigest()
 changed = digest != state.get('digest')
 stale = time.time() - state.get('built', 0) > DAY
+def send_alert(text):
+    """Post text to Discord and/or Telegram, whichever is configured. Never fails the build."""
+    hook = os.environ.get('DISCORD_WEBHOOK_URL', '').strip()
+    tg_token = os.environ.get('TELEGRAM_BOT_TOKEN', '').strip()
+    tg_chat = os.environ.get('TELEGRAM_CHAT_ID', '').strip()
+    targets = []
+    if hook:
+        targets.append(('Discord', hook, {'content': text}))
+    if tg_token and tg_chat:
+        targets.append(('Telegram', 'https://api.telegram.org/bot%s/sendMessage' % tg_token, {'chat_id': tg_chat, 'text': text}))
+    if not targets:
+        log('no alert channel configured')
+    for label, url, payload in targets:
+        req = urllib.request.Request(url, data=json.dumps(payload).encode('utf-8'),
+                                     headers={'Content-Type': 'application/json', 'User-Agent': UA})
+        try:
+            urllib.request.urlopen(req, timeout=30)
+            log(label, 'notified')
+        except Exception as e:
+            log(label, 'notification failed:', e)
+
+def site_url():
+    repo = os.environ.get('GITHUB_REPOSITORY', '')
+    return os.environ.get('SITE_URL') or ('https://%s.github.io/%s/' % tuple(repo.split('/')) if '/' in repo else '')
+
+if os.environ.get('TEST_ALERT'):
+    send_alert('✅ Test alert from the PoE2 patch notes page. Real alerts arrive when GGG edits the notes or posts a hotfix.\n' + site_url())
+
 if not (changed or stale or FORCE):
     log('No change since the last build; nothing to do.')
     sys.exit(0)
@@ -105,20 +133,10 @@ state.update(digest=digest, built=time.time(), lines=line_keys, title=main['titl
              hotfixes=[h['title'] for h in hotfixes])
 json.dump(state, open(state_p, 'w', encoding='utf-8'), indent=1)
 
-hook = os.environ.get('DISCORD_WEBHOOK_URL', '').strip()
-if changed and not first_build and hook:
-    repo = os.environ.get('GITHUB_REPOSITORY', '')
-    site = os.environ.get('SITE_URL') or ('https://%s.github.io/%s/' % tuple(repo.split('/')) if '/' in repo else '')
-    what = 'new hotfix: **%s**' % hotfixes[0]['title'] if hotfixes and hotfixes[0]['title'] not in state.get('notified', []) \
-        else 'patch notes edited'
-    msg = '📜 **PoE2 patch notes updated** (%s): %d new or changed lines.\n%s' % (what, new_count, site)
-    req = urllib.request.Request(hook, data=json.dumps({'content': msg}).encode('utf-8'),
-                                 headers={'Content-Type': 'application/json', 'User-Agent': UA})
-    try:
-        urllib.request.urlopen(req, timeout=30)
-        log('Discord notified')
-    except Exception as e:
-        log('Discord notification failed:', e)
+if changed and not first_build:
+    new_fix = hotfixes and hotfixes[0]['title'] not in state.get('notified', [])
+    what = ('new hotfix: %s' % hotfixes[0]['title']) if new_fix else 'patch notes edited'
+    send_alert('📜 PoE2 patch notes updated (%s): %d new or changed lines.\n%s' % (what, new_count, site_url()))
     state['notified'] = [h['title'] for h in hotfixes]
     json.dump(state, open(state_p, 'w', encoding='utf-8'), indent=1)
 log('done')

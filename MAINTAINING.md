@@ -2,11 +2,25 @@
 
 Notes for the repository owner. Visitors only need the link in the README.
 
-## Optional: Discord alerts
-1. In your Discord server, go to **channel settings → Integrations → Webhooks → New Webhook** and click **Copy Webhook URL**.
-2. On GitHub, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `DISCORD_WEBHOOK_URL` and paste the URL as the value.
+## Optional: update alerts (free)
+When the patch notes really change (an edit or a new hotfix), the workflow can post something like *"📜 PoE2 patch notes updated (new hotfix: 1.0.0b): 12 new or changed lines"* plus the link. Set up either one, or both.
+Secrets are added on GitHub under **Settings → Secrets and variables → Actions → New repository secret**. Nobody can read them back, not even in the logs.
 
-From then on, every real change posts something like *"📜 PoE2 patch notes updated (new hotfix: 1.0.0b): 12 new or changed lines"* with the link.
+### Discord
+1. In your server, hover the channel → ⚙️ **Edit Channel → Integrations → Webhooks → New Webhook**. Optionally rename it (e.g. "PoE2 Patch Notes"), then click **Copy Webhook URL**.
+2. Add the secret `DISCORD_WEBHOOK_URL` = that URL.
+
+### Telegram
+1. In Telegram, open **@BotFather**, send `/newbot`, and pick a name and a username ending in `bot`. BotFather replies with a **token** like `123456:ABC-…`.
+2. Add the bot to the group your friends are in. For a channel, make it an admin there instead. Then send any message in that group.
+3. Open `https://api.telegram.org/bot<TOKEN>/getUpdates` in a browser, with your token in place of `<TOKEN>`. Find `"chat":{"id":…}`; a group id is a negative number like `-1001234567890`.
+4. Add two secrets: `TELEGRAM_BOT_TOKEN` = the token, and `TELEGRAM_CHAT_ID` = that id.
+
+### WhatsApp
+There's no free way to post to a WhatsApp group automatically. The official WhatsApp Business API needs a Meta business account, and its messages are paid outside a narrow free tier. Free workarounds either message only yourself or break WhatsApp's terms. Use Discord or Telegram instead, and share the page link in WhatsApp by hand if you want to.
+
+### Test it
+On the **Actions** tab, open **Update patch notes page → Run workflow**, tick **Send a test message to Discord/Telegram** and run it. A "✅ Test alert" message should arrive within a minute or two. If it doesn't, open the run and read the **Build page** step: it says which channel failed. Real alerts are sent only when the notes have actually changed.
 
 ## Optional: automatic buff/nerf arrows for new lines
 Without this, new or changed lines show up without arrows. You can ask Claude to tag them, or leave them as they are.
