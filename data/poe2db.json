@@ -1,0 +1,3726 @@
+{
+"Ab Aeterno": {
+"cls": "Boots",
+"color": null,
+"req": "Level 65, 34 Str, 34 Dex, 34 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/AbAeterno.webp",
+"ts": 1796720192.3404129
+},
+"Abundant Remnants I": {
+"ts": 1796720192.3404129
+},
+"Abundant Remnants II": {
+"ts": 1796720192.3404129
+},
+"Abyssus": {
+"cls": "Helmets",
+"req": "Level 58, 82 Str",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Accelerated Growth I": {
+"ts": 1796720192.3404129
+},
+"Accelerated Growth II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExplosiveGrowth.webp",
+"ts": 1796720192.3404129
+},
+"Acrimony": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AcrimonySupport.webp",
+"ts": 1796720192.3404129
+},
+"Adhesive Grenades I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StickyBombSupport.webp",
+"ts": 1796720192.3404129
+},
+"Adhesive Grenades II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StickyBombSupport.webp",
+"ts": 1796720192.3404129
+},
+"Admixture": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MixedMaladiesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Adonia's Ego": {
+"cls": "Wands",
+"color": null,
+"req": "Level 65, 23 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CourtlyDiscord.webp",
+"ts": 1796720192.3404129
+},
+"Aegis Aurora": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Aerisvane's Wings": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 52, 36 Str, 36 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/AerisvanesWings.webp",
+"ts": 1796720192.3404129
+},
+"Agnar": {
+"cls": "Two Hand Swords",
+"req": "Level 9, 14 Str, 11 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Ailith's Chimes": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Monastic.webp",
+"ts": 1796720192.3404129
+},
+"Alchemist's Boon": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AlchemistsBoonSkill.webp",
+"ts": 1796720192.3404129
+},
+"Alignment I, II, and III": {
+"ts": 1796720192.3404129
+},
+"Alpha's Howl": {
+"cls": "Helmets",
+"req": "Level 61, 86 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Alpha's Howl",
+"ts": 1796720192.3404129
+},
+"Amanamu's Tithe": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageAmanamu.webp",
+"ts": 1796720192.3404129
+},
+"Ambush Support": {
+"ts": 1796720192.3404129
+},
+"Ammo Conservation III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ChanceToNotConsumeAmmoSupport.webp",
+"ts": 1796720192.3404129
+},
+"Amplification": {
+"ts": 1796720192.3404129
+},
+"Ancestral Advantage": {
+"ts": 1796720192.3404129
+},
+"Ancestral Commander": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Ancestral Inferno": {
+"ts": 1796720192.3404129
+},
+"Ancestral Warrior Totem": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteAncestralWarriorTotem.webp",
+"ts": 1796720192.3404129
+},
+"Apron of Emiran": {
+"cls": "Body Armours",
+"req": "Level 1",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Apron of Emiran",
+"ts": 1796720192.3404129
+},
+"Arakaali's Gift": {
+"cls": "Charms",
+"color": null,
+"req": "Level 24",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/AntidoteUniqueCharm.webp",
+"ts": 1796720192.3404129
+},
+"Arbiter's Reach": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersWard.webp",
+"ts": 1796720192.3404129
+},
+"Arc": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArc.webp",
+"ts": 1796720192.3404129
+},
+"Arcane Parry": {
+"ts": 1796720192.3404129
+},
+"Arcane Surge": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ArcaneSurgeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Archon of Chayula": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp",
+"ts": 1796720192.3404129
+},
+"Arctic Armour": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArcticArmour.webp",
+"ts": 1796720192.3404129
+},
+"Armour Break I, II, III": {
+"ts": 1796720192.3404129
+},
+"Armour Breaker": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHeavyStrike.webp",
+"ts": 1796720192.3404129
+},
+"Armour Demolish I and II": {
+"ts": 1796720192.3404129
+},
+"Armour Explosion": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ArmourExplosionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Armour Implosion": {
+"ts": 1796720192.3404129
+},
+"Artillery Ballista": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercRipwireBallista.webp",
+"ts": 1796720192.3404129
+},
+"Ashcaller": {
+"cls": "Wands",
+"req": "Level 45, 80 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Ashrend": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 11, 21 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Ashrend.webp",
+"ts": 1796720192.3404129
+},
+"Astral Projection": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AstralProjectionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Atmospheric Mana": {
+"ts": 1796720192.3404129
+},
+"Atziri's Acuity": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 33, 42 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/AtzirisAcuity.webp",
+"ts": 1796720192.3404129
+},
+"Atziri's Allure": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageAtziri.webp",
+"ts": 1796720192.3404129
+},
+"Atziri's Contempt": {
+"cls": "Spears",
+"color": null,
+"req": "Level 72, 46 Str, 115 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/AtziriStaffBlood.webp",
+"ts": 1796720192.3404129
+},
+"Atziri's Rule": {
+"cls": "Staves",
+"color": null,
+"req": "Level 70, 114 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/AtziriStaff.webp",
+"ts": 1796720192.3404129
+},
+"Ball Lightning": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBallLightning.webp",
+"ts": 1796720192.3404129
+},
+"Barbs III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BarbsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Barkskin": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBarkSkin.webp",
+"ts": 1796720192.3404129
+},
+"Barrage": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBarrageSkill.webp",
+"ts": 1796720192.3404129
+},
+"Battershout": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BattershoutSupport.webp",
+"ts": 1796720192.3404129
+},
+"Beetlebite": {
+"cls": "Boots",
+"req": "Level 16, 14 Dex, 14 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Beetlebite",
+"ts": 1796720192.3404129
+},
+"Beguiling Shades": {
+"ts": 1796720192.3404129
+},
+"Behead I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BeheadSupport.webp",
+"ts": 1796720192.3404129
+},
+"Belmund's Bandolier": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Belmund's Bane": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Benevolence": {
+"cls": "One Hand Swords",
+"req": "Level 54, 44 Str, 62 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Berserk": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BeserkSkill.webp",
+"ts": 1796720192.3404129
+},
+"Bhatair's Vengeance": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/ShatteredFang.webp",
+"ts": 1796720192.3404129
+},
+"Bidding III": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BiddingSupport.webp",
+"ts": 1796720192.3404129
+},
+"Bind Spectre": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBindSpectre.webp",
+"ts": 1796720192.3404129
+},
+"Birth of Fury": {
+"cls": "Boots",
+"color": null,
+"req": "Level 33, 45 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/BirthOfFury.webp",
+"ts": 1796720192.3404129
+},
+"Biting Frost I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BitingFrostSupport.webp",
+"ts": 1796720192.3404129
+},
+"Biting Frost II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BitingFrostSupport.webp",
+"ts": 1796720192.3404129
+},
+"Blackflame": {
+"cls": "Rings",
+"color": null,
+"req": "Level 20",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BlackFlameChaos.webp",
+"ts": 1796720192.3404129
+},
+"Blade Conduit": {
+"ts": 1796720192.3404129
+},
+"Blade Eruption": {
+"ts": 1796720192.3404129
+},
+"Blade Plunge": {
+"ts": 1796720192.3404129
+},
+"Blade Vortex": {
+"src": "seed/SkillIcons/Blade Vortex",
+"ts": 1796720192.3404129
+},
+"Blade of Night": {
+"ts": 1796720192.3404129
+},
+"Bleed I, II, III, and IV": {
+"ts": 1796720192.3404129
+},
+"Bleeding Concoction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionBleedSkill.webp",
+"ts": 1796720192.3404129
+},
+"Blind I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlindSupport.webp",
+"ts": 1796720192.3404129
+},
+"Blind II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlindSupport.webp",
+"ts": 1796720192.3404129
+},
+"Blindside": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlindsideSupport.webp",
+"ts": 1796720192.3404129
+},
+"Blood Hunt": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHuntSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Blood Price": {
+"cls": "Helmets",
+"color": null,
+"req": "Level 51, 73 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BloodPrice.webp",
+"ts": 1796720192.3404129
+},
+"Blood Rage": {
+"src": "seed/SkillIcons/Blood Rage",
+"ts": 1796720192.3404129
+},
+"Blood Reave": {
+"ts": 1796720192.3404129
+},
+"Bloodbarrier": {
+"cls": "Bucklers",
+"color": null,
+"req": "Level 16, 25 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/BloodBarrier.webp",
+"ts": 1796720192.3404129
+},
+"Bloodied Blade": {
+"ts": 1796720192.3404129
+},
+"Bloodthirst": {
+"ts": 1796720192.3404129
+},
+"Blue Flame Bracers": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Blue Tongue": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Bone Cage": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneCage.webp",
+"ts": 1796720192.3404129
+},
+"Bone Offering": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneOffering.webp",
+"ts": 1796720192.3404129
+},
+"Bonemeld": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Boneshatter": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteBoneshatter.webp",
+"ts": 1796720192.3404129
+},
+"Bonestorm": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneStorm.webp",
+"ts": 1796720192.3404129
+},
+"Bounty": {
+"ts": 1796720192.3404129
+},
+"Bounty II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/LifeFlaskSupport.webp",
+"ts": 1796720192.3404129
+},
+"Brambleslam": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BriarpatchSupport.webp",
+"ts": 1796720192.3404129
+},
+"Branching Fissures": {
+"ts": 1796720192.3404129
+},
+"Break Endurance": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/breakendurance.webp",
+"ts": 1796720192.3404129
+},
+"Break Posture": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/dazedbreaksupport.webp",
+"ts": 1796720192.3404129
+},
+"Breaking Pin": {
+"ts": 1796720192.3404129
+},
+"Briarpatch": {
+"cls": "Boots",
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBriarpatch.webp",
+"ts": 1796720192.3404129
+},
+"Briskwrap": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 22, 37 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Briskwrap.webp",
+"ts": 1796720192.3404129
+},
+"Bristleboar": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Bristleboar.webp",
+"ts": 1796720192.3404129
+},
+"Brittle Armour": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrittleArmour.webp",
+"ts": 1796720192.3404129
+},
+"Brutality I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrutalitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Brutality II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrutalitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Brutality III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrutalitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Brutus' Brain": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageMeatshield.webp",
+"ts": 1796720192.3404129
+},
+"Byrnabas": {
+"cls": "Belts",
+"color": null,
+"req": "Level 14",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Byrnabas.webp",
+"ts": 1796720192.3404129
+},
+"Cadiro's Gambit": {
+"cls": "Quivers",
+"color": null,
+"req": "Level 66",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/PerandusTurnstile.webp",
+"ts": 1796720192.3404129
+},
+"Caltrops": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CaltropsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Candlemaker": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 12, 17 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Candlemaker.webp",
+"ts": 1796720192.3404129
+},
+"Carnage Heart": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 8",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/CarnageHeart.webp",
+"ts": 1796720192.3404129
+},
+"Cast on Critical": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCritSkill.webp",
+"ts": 1796720192.3404129
+},
+"Cast on Dodge": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnDodgeRollSkill.webp",
+"ts": 1796720192.3404129
+},
+"Cast on Elemental Ailment": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastonFreezeShockIgnite.webp",
+"ts": 1796720192.3404129
+},
+"Catalysing Elements": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CatalysingElementsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Catha's Brilliance": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/CathasBrilliance.webp",
+"ts": 1796720192.3404129
+},
+"Catharsis": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CleanseSupport.webp",
+"ts": 1796720192.3404129
+},
+"Chaos Attunement": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AddedChaosDamageSupport.webp",
+"ts": 1796720192.3404129
+},
+"Charge Regulation": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChargeMasteryDeath.webp",
+"ts": 1796720192.3404129
+},
+"Charged Slash": {
+"ts": 1796720192.3404129
+},
+"Charged Staff": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkChargedStaff.webp",
+"ts": 1796720192.3404129
+},
+"Cleaving Stance": {
+"ts": 1796720192.3404129
+},
+"Cloak of Darkness": {
+"ts": 1796720192.3404129
+},
+"Cluster Grenade": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercClusterGrenade.webp",
+"ts": 1796720192.3404129
+},
+"Cluster Trap": {
+"ts": 1796720192.3404129
+},
+"Cobra Lash": {
+"src": "seed/SkillIcons/Cobra Lash",
+"ts": 1796720192.3404129
+},
+"Cold Exposure": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ColdExposureSupport.webp",
+"ts": 1796720192.3404129
+},
+"Cold Inhibitor": {
+"ts": 1796720192.3404129
+},
+"Cold Penetration": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ColdPenetrationSupport.webp",
+"ts": 1796720192.3404129
+},
+"Combo Finisher I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ComboFinisherSupport.webp",
+"ts": 1796720192.3404129
+},
+"Combo Finisher II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ComboFinisherSupport.webp",
+"ts": 1796720192.3404129
+},
+"Combustion": {
+"ts": 1796720192.3404129
+},
+"Comet": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressComet.webp",
+"ts": 1796720192.3404129
+},
+"Commiserate": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CommiserateSupport.webp",
+"ts": 1796720192.3404129
+},
+"Conceal": {
+"ts": 1796720192.3404129
+},
+"Concussive Trap": {
+"ts": 1796720192.3404129
+},
+"Conductive Runes": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp",
+"ts": 1796720192.3404129
+},
+"Conqueror's Demand": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Contagion": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchContagion.webp",
+"ts": 1796720192.3404129
+},
+"Contingency Plan": {
+"ts": 1796720192.3404129
+},
+"Controlled Destruction": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ControlledDestructionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Convalescence": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ConvalescenceSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Cooldown Recovery I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CooldownReductionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Cooldown Recovery II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CooldownReductionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Corona of the Red Sun": {
+"cls": "Helmets",
+"color": null,
+"req": "Level 36, 52 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CoronaOfTheRedSun.webp",
+"ts": 1796720192.3404129
+},
+"Corrosion": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CorrosionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Corrupting Cry": {
+"ts": 1796720192.3404129
+},
+"Coward's Legacy": {
+"cls": "Belts",
+"color": null,
+"req": "Level 40",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/CowardsLegacy.webp",
+"ts": 1796720192.3404129
+},
+"Crackling Barrier": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/LightningThornsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Cradle of Blood": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Crater": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FissureOnLandingSupport.webp",
+"ts": 1796720192.3404129
+},
+"Crazed Minions": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CrazedMinionsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Creeping Chill": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CreepingChillSupport.webp",
+"ts": 1796720192.3404129
+},
+"Crescendo II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExtendedCombo.webp",
+"ts": 1796720192.3404129
+},
+"Crescendo III": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExtendedCombo.webp",
+"ts": 1796720192.3404129
+},
+"Cross Slash": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidCrossSlash.webp",
+"ts": 1796720192.3404129
+},
+"Cull the Weak": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrenziedLungeSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Culmination I and II": {
+"ts": 1796720192.3404129
+},
+"Cyclone": {
+"src": "seed/SkillIcons/Cyclone",
+"ts": 1796720192.3404129
+},
+"Daresso's Defiance": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Dark Effigy": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchDarkEffigy.webp",
+"ts": 1796720192.3404129
+},
+"Darktongue's Reproach": {
+"ts": 1796720192.3404129
+},
+"Deadly Resolve": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DangerousResolveSupport.webp",
+"ts": 1796720192.3404129
+},
+"Death's Hand": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Deathblow": {
+"cls": "Gloves",
+"req": "Level 33, 24 Str, 24 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Deathblow",
+"ts": 1796720192.3404129
+},
+"Decay": {
+"ts": 1796720192.3404129
+},
+"Decaying Hex": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DecayingHexSupport.webp",
+"ts": 1796720192.3404129
+},
+"Decree of Loyalty": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 70, 67 Str, 67 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/UnfalteringFaith.webp",
+"ts": 1796720192.3404129
+},
+"Defensive Stance": {
+"src": "seed/SkillIcons/Defensive Stance",
+"ts": 1796720192.3404129
+},
+"Delayed Reaction": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DelayedReactionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Derange": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DerangeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Despair": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Despair.webp",
+"ts": 1796720192.3404129
+},
+"Detonate": {
+"ts": 1796720192.3404129
+},
+"Detonate Living": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp",
+"ts": 1796720192.3404129
+},
+"Detonating Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerDetonatingArrowSkill.webp",
+"ts": 1796720192.3404129
+},
+"Disengage": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ImpaleSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Dismember I": {
+"ts": 1796720192.3404129
+},
+"Dismember II": {
+"ts": 1796720192.3404129
+},
+"Doedre's Tenure": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 16, 22 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EnraptHands.webp",
+"ts": 1796720192.3404129
+},
+"Domhan's Despair": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Doryani's Prototype": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 37, 34 Str, 34 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/DoryanisPrototype.webp",
+"ts": 1796720192.3404129
+},
+"Double Barrel I and II": {
+"ts": 1796720192.3404129
+},
+"Double Barrel III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DoubleBarrelSupport.webp",
+"ts": 1796720192.3404129
+},
+"Dreadroar": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Dreamer's Knell": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageDreamer.webp",
+"ts": 1796720192.3404129
+},
+"Duplicity": {
+"ts": 1796720192.3404129
+},
+"Durability II": {
+"ts": 1796720192.3404129
+},
+"Duskblight": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Dustbloom": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 26, 43 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Dustbloom.webp",
+"ts": 1796720192.3404129
+},
+"Earthquake": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthquake.webp",
+"ts": 1796720192.3404129
+},
+"Earthrend": {
+"ts": 1796720192.3404129
+},
+"Earthshatter": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthshatter.webp",
+"ts": 1796720192.3404129
+},
+"Echoing Strikes": {
+"ts": 1796720192.3404129
+},
+"Eclipse": {
+"ts": 1796720192.3404129
+},
+"Edge of Confluence": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Edyrn's Tusks": {
+"cls": "Body Armours",
+"req": "Level 11, 21 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Edyrn's Tusks",
+"ts": 1796720192.3404129
+},
+"Electrocute": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ElectrocuteSupport.webp",
+"ts": 1796720192.3404129
+},
+"Electrocuting Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerElectrocutingRodSkill.webp",
+"ts": 1796720192.3404129
+},
+"Electrocution Trap": {
+"ts": 1796720192.3404129
+},
+"Elemental Armament III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/WeaponElementalDamageSupport.webp",
+"ts": 1796720192.3404129
+},
+"Elemental Discharge": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ElementalDischargeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Elemental Penetration": {
+"src": "seed/SkillIcons/Elemental Penetration",
+"ts": 1796720192.3404129
+},
+"Elemental Sundering": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressExtraElements.webp",
+"ts": 1796720192.3404129
+},
+"Elemental Weakness": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/elementalweakness.webp",
+"ts": 1796720192.3404129
+},
+"Elysium": {
+"cls": "One Hand Swords",
+"req": "Level 27, 24 Str, 33 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Ember Fusillade": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
+"ts": 1796720192.3404129
+},
+"Embitter": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmbitterSupport.webp",
+"ts": 1796720192.3404129
+},
+"Empire's Grasp": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 52, 64 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EmpiresGrasp.webp",
+"ts": 1796720192.3404129
+},
+"Empowered Sparks I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmpoweredSparks.webp",
+"ts": 1796720192.3404129
+},
+"Empowered Sparks II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmpoweredSparks.webp",
+"ts": 1796720192.3404129
+},
+"Enduring Impact I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EnduranceOnHeavyStunSupport.webp",
+"ts": 1796720192.3404129
+},
+"Enduring Impact II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EnduranceOnHeavyStunSupport.webp",
+"ts": 1796720192.3404129
+},
+"Enfeeble": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/enfeeble.webp",
+"ts": 1796720192.3404129
+},
+"Enfolding Dawn": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/EnfoldingDawn.webp",
+"ts": 1796720192.3404129
+},
+"Engage": {
+"ts": 1796720192.3404129
+},
+"Eonyr's Thunder": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/ScaleofEonyr.webp",
+"ts": 1796720192.3404129
+},
+"Eroding Sands": {
+"ts": 1796720192.3404129
+},
+"Ervig's Ruin": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Escalating Totems": {
+"ts": 1796720192.3404129
+},
+"Escape Shot": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerFrostEscapeShot.webp",
+"ts": 1796720192.3404129
+},
+"Essence Drain": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchEssenceDrain.webp",
+"ts": 1796720192.3404129
+},
+"Eternal Flame I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EternalFlameSupport.webp",
+"ts": 1796720192.3404129
+},
+"Eternal Flame III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EternalFlameSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ethereal Knives": {
+"src": "seed/SkillIcons/Ethereal Knives",
+"ts": 1796720192.3404129
+},
+"Everlasting Gaze": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Eviscerate": {
+"ts": 1796720192.3404129
+},
+"Excise": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExciseSupport.webp",
+"ts": 1796720192.3404129
+},
+"Excision": {
+"ts": 1796720192.3404129
+},
+"Execrate": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpanseSupport.webp",
+"ts": 1796720192.3404129
+},
+"Expanse": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExecrateSupport.webp",
+"ts": 1796720192.3404129
+},
+"Exploit Weakness": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExploitWeaknessSupport.webp",
+"ts": 1796720192.3404129
+},
+"Explosive Concoction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionFireSkill.webp",
+"ts": 1796720192.3404129
+},
+"Explosive Concoction Mini Flasks": {
+"ts": 1796720192.3404129
+},
+"Explosive Grenade": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExplosiveGrenade.webp",
+"ts": 1796720192.3404129
+},
+"Explosive Retreat": {
+"ts": 1796720192.3404129
+},
+"Explosive Shot": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotIncendiary.webp",
+"ts": 1796720192.3404129
+},
+"Explosive Spear": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressRemoteMineSpear.webp",
+"ts": 1796720192.3404129
+},
+"Eye of Winter": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressEyeofWinter.webp",
+"ts": 1796720192.3404129
+},
+"Ezomyte Peak": {
+"cls": "Helmets",
+"req": "Level 12, 19 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Ezomyte Peak",
+"ts": 1796720192.3404129
+},
+"Falling Thunder": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkLightningStrike.webp",
+"ts": 1796720192.3404129
+},
+"Fan the Flames": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FanTheFlames.webp",
+"ts": 1796720192.3404129
+},
+"Feeding Frenzy II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FeedingFrenzySupport.webp",
+"ts": 1796720192.3404129
+},
+"Fellflight": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Feral Invocation": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFeralInvocation.webp",
+"ts": 1796720192.3404129
+},
+"Ferocious Roar": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearWarcry.webp",
+"ts": 1796720192.3404129
+},
+"Fidelio": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Fire Inhibitor": {
+"ts": 1796720192.3404129
+},
+"Fire Penetration": {
+"src": "seed/SkillIcons/Fire Penetration",
+"ts": 1796720192.3404129
+},
+"Fire Penetration II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FirePenetrationSupport.webp",
+"ts": 1796720192.3404129
+},
+"Fire Trap": {
+"src": "seed/SkillIcons/Fire Trap",
+"ts": 1796720192.3404129
+},
+"Fireball": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp",
+"ts": 1796720192.3404129
+},
+"Firestorm": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFirestorm.webp",
+"ts": 1796720192.3404129
+},
+"Fist of War III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FistOfWarSupport.webp",
+"ts": 1796720192.3404129
+},
+"Flame Breath": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFlameBreath.webp",
+"ts": 1796720192.3404129
+},
+"Flameblast": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFlameblast.webp",
+"ts": 1796720192.3404129
+},
+"Flicker Strike": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFlickerStrikeTeleport.webp",
+"ts": 1796720192.3404129
+},
+"Font of Anger": {
+"ts": 1796720192.3404129
+},
+"Forge Hammer": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorForgeHammer.webp",
+"ts": 1796720192.3404129
+},
+"Forgotten Warden": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 70, 67 Dex, 67 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheAncientOrder.webp",
+"ts": 1796720192.3404129
+},
+"Fortress II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/WallFortressSupport.webp",
+"ts": 1796720192.3404129
+},
+"Foxshade": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 4, 10 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Foxform.webp",
+"ts": 1796720192.3404129
+},
+"Fragmentation Rounds": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPhysical.webp",
+"ts": 1796720192.3404129
+},
+"Freezing Mark": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingMarkSkill.webp",
+"ts": 1796720192.3404129
+},
+"Freezing Trap": {
+"ts": 1796720192.3404129
+},
+"Frenzied Riposte": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RetortSupport.webp",
+"ts": 1796720192.3404129
+},
+"Fresh Clip I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DamagePerBoltReloadedRecentlySupport.webp",
+"ts": 1796720192.3404129
+},
+"Fresh Clip II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DamagePerBoltReloadedRecentlySupport.webp",
+"ts": 1796720192.3404129
+},
+"From the Icy Brink": {
+"ts": 1796720192.3404129
+},
+"Frost Darts": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrostDartsSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Frost Wall": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostWall.webp",
+"ts": 1796720192.3404129
+},
+"Frostbolt": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostbolt.webp",
+"ts": 1796720192.3404129
+},
+"Frostfire": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FrostfireSupport.webp",
+"ts": 1796720192.3404129
+},
+"Frostflame Nova": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp",
+"ts": 1796720192.3404129
+},
+"Frozen Locus": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkIceAmbush.webp",
+"ts": 1796720192.3404129
+},
+"Frozen Spite": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FrozenSpiteSupport.webp",
+"ts": 1796720192.3404129
+},
+"Fulminating Concoction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionLightningSkill.webp",
+"ts": 1796720192.3404129
+},
+"Furious Slam": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearSlam.webp",
+"ts": 1796720192.3404129
+},
+"Fury of the King": {
+"cls": "Talismans",
+"color": null,
+"req": "Level 72, 94 Str, 67 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/VesselOfWrath.webp",
+"ts": 1796720192.3404129
+},
+"Fury of the Mountain": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFuryoftheMountain.webp",
+"ts": 1796720192.3404129
+},
+"Galvanic Field": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GalvanicFieldWeaponSkill.webp",
+"ts": 1796720192.3404129
+},
+"Galvanic Shards": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotStormblast.webp",
+"ts": 1796720192.3404129
+},
+"Galvanising Blades I": {
+"ts": 1796720192.3404129
+},
+"Galvanising Blades II": {
+"ts": 1796720192.3404129
+},
+"Gambleshot": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/GambleshotSupport.webp",
+"ts": 1796720192.3404129
+},
+"Garukhan's Resolve": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Garukhan.webp",
+"ts": 1796720192.3404129
+},
+"Gas Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerGasCloudSkill.webp",
+"ts": 1796720192.3404129
+},
+"Gas Grenade": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ToxicGrenade.webp",
+"ts": 1796720192.3404129
+},
+"Gatecrasher": {
+"req": "Level 10, 13 Str, 13 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Gathering Storm": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGatheringStorm.webp",
+"ts": 1796720192.3404129
+},
+"Glacial Bolt": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPermafrost.webp",
+"ts": 1796720192.3404129
+},
+"Glacial Cascade": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGlacialCascade.webp",
+"ts": 1796720192.3404129
+},
+"Glacial Lance": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressGlacialLance.webp",
+"ts": 1796720192.3404129
+},
+"Gladiator's Prowess": {
+"ts": 1796720192.3404129
+},
+"Gloomform": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 11, 13 Dex, 13 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/GatheringGloom.webp",
+"ts": 1796720192.3404129
+},
+"Glorious Carnage": {
+"ts": 1796720192.3404129
+},
+"Glowswarm": {
+"cls": "Rings",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Glowswarm.webp",
+"ts": 1796720192.3404129
+},
+"Gouge": {
+"ts": 1796720192.3404129
+},
+"Graveturn Bell": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Greatwolf's Bane": {
+"ts": 1796720192.3404129
+},
+"Greentusk": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Grim Bargain": {
+"ts": 1796720192.3404129
+},
+"Grim Pillars": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp",
+"ts": 1796720192.3404129
+},
+"Grounding Rod": {
+"ts": 1796720192.3404129
+},
+"Growing Storm": {
+"ts": 1796720192.3404129
+},
+"Guiding Palm of the Eye": {
+"cls": "Sceptres",
+"color": null,
+"req": "Level 65, 17 Str, 38 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmCold.webp",
+"ts": 1796720192.3404129
+},
+"Guiding Palm of the Heart": {
+"cls": "Sceptres",
+"color": null,
+"req": "Level 65, 17 Str, 38 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmFire.webp",
+"ts": 1796720192.3404129
+},
+"Guiding Palm of the Mind": {
+"cls": "Sceptres",
+"color": null,
+"req": "Level 65, 17 Str, 38 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmLightning.webp",
+"ts": 1796720192.3404129
+},
+"Haemocrystals": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/HaemocrystalsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Haemorrhage": {
+"ts": 1796720192.3404129
+},
+"Hailstorm Rounds": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadePermafrost.webp",
+"ts": 1796720192.3404129
+},
+"Hammer of the Gods": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHammerOfTheGods.webp",
+"ts": 1796720192.3404129
+},
+"Hand of Chayula": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkHandOfChayula.webp",
+"ts": 1796720192.3404129
+},
+"Hand of Weeping Black": {
+"cls": "Sceptres",
+"req": "Level 26",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Hand of the Lords": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Harmonic Remnants I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RushedRemnantsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Harmonic Remnants II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RushedRemnantsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Headhunter": {
+"cls": "Belts",
+"color": null,
+"req": "Level 50",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Headhunter.webp",
+"ts": 1796720192.3404129
+},
+"Heightened Charges": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PotencySupport.webp",
+"ts": 1796720192.3404129
+},
+"Heightened Curse": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CurseEffectSupport.webp",
+"ts": 1796720192.3404129
+},
+"Herald of Ash": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp",
+"ts": 1796720192.3404129
+},
+"Herald of Blood": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
+"ts": 1796720192.3404129
+},
+"Herald of Plague": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAgonySkill.webp",
+"ts": 1796720192.3404129
+},
+"Hexblast": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchHexBlast.webp",
+"ts": 1796720192.3404129
+},
+"Hexbloom": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/HexBloomSupport.webp",
+"ts": 1796720192.3404129
+},
+"High Velocity Rounds": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPhysical.webp",
+"ts": 1796720192.3404129
+},
+"Hiltless": {
+"cls": "Two Hand Swords",
+"req": "Level 27, 33 Str, 24 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Hinekora's Sight": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 44",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/HinekorasSight.webp",
+"ts": 1796720192.3404129
+},
+"Hinekora's Will": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Holy Descent": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/HolyDescentSupport.webp",
+"ts": 1796720192.3404129
+},
+"Hyrri's Draw": {
+"ts": 1796720192.3404129
+},
+"Ice Bite I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IceBiteSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ice Bite II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IceBiteSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ice Nova": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIceNova.webp",
+"ts": 1796720192.3404129
+},
+"Ice Shards": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotPermafrost.webp",
+"ts": 1796720192.3404129
+},
+"Ice Shot": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerIceShot.webp",
+"ts": 1796720192.3404129
+},
+"Ice Tipped Arrows": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShearingBolts.webp",
+"ts": 1796720192.3404129
+},
+"Icefang's Orbit": {
+"cls": "Rings",
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Icetomb": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 16, 17 Str, 17 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Icetomb.webp",
+"ts": 1796720192.3404129
+},
+"Idle Hands": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 28, 36 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/IdleHands.webp",
+"ts": 1796720192.3404129
+},
+"Igniferis": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 65",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Igniferis.webp",
+"ts": 1796720192.3404129
+},
+"Ignite I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IgnitionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ignite II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IgnitionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ignite III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IgnitionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Immaculate Adherence": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 30",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ChainsOfAdherence.webp",
+"ts": 1796720192.3404129
+},
+"Imminent Doom": {
+"ts": 1796720192.3404129
+},
+"Impaling Blade I": {
+"ts": 1796720192.3404129
+},
+"Impaling Blade II": {
+"ts": 1796720192.3404129
+},
+"Impaling Blade III": {
+"ts": 1796720192.3404129
+},
+"Impending Doom": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ImpendingDoomSupport.webp",
+"ts": 1796720192.3404129
+},
+"Incendiary Shot": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotIncendiary.webp",
+"ts": 1796720192.3404129
+},
+"Incinerate": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIncinerate.webp",
+"ts": 1796720192.3404129
+},
+"Incision": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IncisionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Inexorable Critical I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InevitableCriticalsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Inexorable Critical II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InevitableCriticalsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Infernal Cry": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteInfernalCry.webp",
+"ts": 1796720192.3404129
+},
+"Infernal Empowerment": {
+"ts": 1796720192.3404129
+},
+"Infernoclasp": {
+"cls": "Belts",
+"req": "Level 24",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Infernoclasp",
+"ts": 1796720192.3404129
+},
+"Infusion Inhibitor": {
+"ts": 1796720192.3404129
+},
+"Inhibitor": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InhibitorSupport.webp",
+"ts": 1796720192.3404129
+},
+"Innervate": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Innervate.webp",
+"ts": 1796720192.3404129
+},
+"Innocence's Ambition": {
+"ts": 1796720192.3404129
+},
+"Intimidate": {
+"src": "seed/SkillIcons/Intimidate",
+"ts": 1796720192.3404129
+},
+"Irongrasp": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 16, 17 Str, 17 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Irongrasp.webp",
+"ts": 1796720192.3404129
+},
+"Iter Exilium": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Jagged Edge": {
+"ts": 1796720192.3404129
+},
+"Jagged Ground I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/JaggedGroundSupport.webp",
+"ts": 1796720192.3404129
+},
+"Jagged Ground II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/JaggedGroundSupport.webp",
+"ts": 1796720192.3404129
+},
+"Kaom's Roots": {
+"cls": "Boots",
+"req": "Level 54, 72 Str",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Keelhaul": {
+"cls": "Belts",
+"req": "Level 1",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Keelhaul",
+"ts": 1796720192.3404129
+},
+"Keeper of the Arc": {
+"cls": "Helmets",
+"color": null,
+"req": "Level 62, 36 Str, 36 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/KeeperOfTheArc.webp",
+"ts": 1796720192.3404129
+},
+"Killing Palm": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkKillingPalm.webp",
+"ts": 1796720192.3404129
+},
+"Killjoy": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 16, 13 Dex, 13 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Killjoy.webp",
+"ts": 1796720192.3404129
+},
+"Kingsguard": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 33, 54 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Kingsguard.webp",
+"ts": 1796720192.3404129
+},
+"Leap Slam": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteLeapSlam.webp",
+"ts": 1796720192.3404129
+},
+"Legionstride": {
+"cls": "Boots",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Legionstride.webp",
+"ts": 1796720192.3404129
+},
+"Leylines": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp",
+"ts": 1796720192.3404129
+},
+"Lifesprig": {
+"cls": "Wands",
+"color": null,
+"req": "Level 2",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/Lifesprig.webp",
+"ts": 1796720192.3404129
+},
+"Lighting Penetration": {
+"ts": 1796720192.3404129
+},
+"Lightning Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningArrow.webp",
+"ts": 1796720192.3404129
+},
+"Lightning Conduit": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningConduit.webp",
+"ts": 1796720192.3404129
+},
+"Lightning Inhibitor": {
+"ts": 1796720192.3404129
+},
+"Lightning Rod": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningRodRainSkill.webp",
+"ts": 1796720192.3404129
+},
+"Lightning Spear": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressStormSpear.webp",
+"ts": 1796720192.3404129
+},
+"Lightning Warp": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningWarp.webp",
+"ts": 1796720192.3404129
+},
+"Ligurium Talisman": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 35",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/LiguriumTalisman.webp",
+"ts": 1796720192.3404129
+},
+"Liminal Coil": {
+"cls": "Wands",
+"color": null,
+"req": "Level 65, 114 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CoilOfUndoing.webp",
+"ts": 1796720192.3404129
+},
+"Living Bomb": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LivingBombWeaponSkill.webp",
+"ts": 1796720192.3404129
+},
+"Long Fuse I and II": {
+"ts": 1796720192.3404129
+},
+"Lunar Assault": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidLunarAssault.webp",
+"ts": 1796720192.3404129
+},
+"Lunar Bombardment": {
+"ts": 1796720192.3404129
+},
+"Lundara's Gale": {
+"ts": 1796720192.3404129
+},
+"Magma Barrier": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMagmaBarrier.webp",
+"ts": 1796720192.3404129
+},
+"Makoto": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Mana Flare": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ManaFlareSupport.webp",
+"ts": 1796720192.3404129
+},
+"Mantra of Destruction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkMantraofDestruction.webp",
+"ts": 1796720192.3404129
+},
+"Mark for Death": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SingleOutSupport.webp",
+"ts": 1796720192.3404129
+},
+"Mark for Death II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SingleOutSupport.webp",
+"ts": 1796720192.3404129
+},
+"Medved's Felling": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MedvedsFelling.webp",
+"ts": 1796720192.3404129
+},
+"Meginord's Girdle": {
+"cls": "Belts",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/MeginordsGirdle.webp",
+"ts": 1796720192.3404129
+},
+"Meginord's Pride": {
+"ts": 1796720192.3404129
+},
+"Melting Maelstrom": {
+"cls": "Mana Flasks",
+"color": null,
+"req": "Level 60",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/MeltingMaelstrom.webp",
+"ts": 1796720192.3404129
+},
+"Midnight Braid": {
+"cls": "Belts",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/MidnightBraid.webp",
+"ts": 1796720192.3404129
+},
+"Mirage Archer": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LingeringMirageSkill.webp",
+"ts": 1796720192.3404129
+},
+"Mirage Archer, now Projected Mirage": {
+"ts": 1796720192.3404129
+},
+"Molten Blast": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMoltenBlast.webp",
+"ts": 1796720192.3404129
+},
+"Molten Forge": {
+"ts": 1796720192.3404129
+},
+"Morgana's Tempest": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MorganasTempest.webp",
+"ts": 1796720192.3404129
+},
+"Mortar Cannon": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GrenadeBallistaSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Multitrap": {
+"ts": 1796720192.3404129
+},
+"Muster": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/VariedTroopsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Myris Uxor": {
+"cls": "Helmets",
+"color": null,
+"req": "Level 56, 79 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MyrisUxor.webp",
+"ts": 1796720192.3404129
+},
+"Mysticism I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MysticismSupport.webp",
+"ts": 1796720192.3404129
+},
+"Mysticism II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MysticismSupport.webp",
+"ts": 1796720192.3404129
+},
+"Nebuloch": {
+"cls": "One Hand Maces",
+"color": null,
+"req": "Level 55, 97 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Nebuloch.webp",
+"ts": 1796720192.3404129
+},
+"Ngamahu's Fire": {
+"ts": 1796720192.3404129
+},
+"Nightfall": {
+"cls": "Shields",
+"color": null,
+"req": "Level 70, 249 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp",
+"ts": 1796720192.3404129
+},
+"Nighthowl": {
+"req": "Level 14",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Nightmare": {
+"ts": 1796720192.3404129
+},
+"Nightscale": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 45, 56 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Nightscale.webp",
+"ts": 1796720192.3404129
+},
+"Nightwalker": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Nova Projectiles II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/NovaProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Null Trap": {
+"ts": 1796720192.3404129
+},
+"Obern's Bastion": {
+"cls": "Boots",
+"color": null,
+"req": "Level 33, 26 Str, 26 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/ObernsBastion.webp",
+"ts": 1796720192.3404129
+},
+"Oil Barrage": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidElectricSpittle.webp",
+"ts": 1796720192.3404129
+},
+"Olroth's Conviction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsConviction.webp",
+"ts": 1796720192.3404129
+},
+"Olroth's Resolve": {
+"cls": "Life Flasks",
+"color": null,
+"req": "Level 60",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/OlrothsResolve.webp",
+"ts": 1796720192.3404129
+},
+"Open Wound": {
+"ts": 1796720192.3404129
+},
+"Open Wound II": {
+"ts": 1796720192.3404129
+},
+"Orb of Storms": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressOrbOfStorms.webp",
+"ts": 1796720192.3404129
+},
+"Oro's Sacrifice": {
+"cls": "Two Hand Swords",
+"req": "Level 54, 62 Str, 44 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Overchannel": {
+"ts": 1796720192.3404129
+},
+"Overcharge": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/OverchargeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Overpowering Fury": {
+"ts": 1796720192.3404129
+},
+"Overreach": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ReachSupport.webp",
+"ts": 1796720192.3404129
+},
+"Overwhelming Presence": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OverwhelmingPressureSkill.webp",
+"ts": 1796720192.3404129
+},
+"Palm of the Dreamer": {
+"cls": "Sceptres",
+"color": null,
+"req": "Level 65, 17 Str, 38 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/OpenPalmOfTheDreamer.webp",
+"ts": 1796720192.3404129
+},
+"Pandemonius": {
+"cls": "Amulets",
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Parry": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBucklerParry.webp",
+"ts": 1796720192.3404129
+},
+"Penance": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Perfect Strike": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BrutePerfectStrike.webp",
+"ts": 1796720192.3404129
+},
+"Perfection": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PerfectionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Perforate": {
+"src": "seed/SkillIcons/Perforate",
+"ts": 1796720192.3404129
+},
+"Persistent Ground I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DomainSupport.webp",
+"ts": 1796720192.3404129
+},
+"Persistent Ground II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DomainSupport.webp",
+"ts": 1796720192.3404129
+},
+"Persistent Ground III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DomainSupport.webp",
+"ts": 1796720192.3404129
+},
+"Pestilent Volley": {
+"ts": 1796720192.3404129
+},
+"Pin I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PinSupport.webp",
+"ts": 1796720192.3404129
+},
+"Pin II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PinSupport.webp",
+"ts": 1796720192.3404129
+},
+"Pin III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PinSupport.webp",
+"ts": 1796720192.3404129
+},
+"Pinned": {
+"src": "seed/SkillIcons/Pinned",
+"ts": 1796720192.3404129
+},
+"Pinpoint Critical": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PinpointCriticalSupport.webp",
+"ts": 1796720192.3404129
+},
+"Plague Bearer": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPlagueBearerSkill.webp",
+"ts": 1796720192.3404129
+},
+"Planned Fuse": {
+"ts": 1796720192.3404129
+},
+"Plasma Blast": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotStormblast.webp",
+"ts": 1796720192.3404129
+},
+"Poison I, II, and III": {
+"ts": 1796720192.3404129
+},
+"Poison Spores": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PoisonSporesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Poison Trap": {
+"ts": 1796720192.3404129
+},
+"Poisonburst Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBurstArrow.webp",
+"ts": 1796720192.3404129
+},
+"Potent Exposure": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StripAwaySupport.webp",
+"ts": 1796720192.3404129
+},
+"Pounce": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWolfLeapAttack.webp",
+"ts": 1796720192.3404129
+},
+"Powertread": {
+"cls": "Boots",
+"color": null,
+"req": "Level 33, 26 Dex, 26 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Powertread.webp",
+"ts": 1796720192.3404129
+},
+"Practical Magic I": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+"ts": 1796720192.3404129
+},
+"Practical Magic II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+"ts": 1796720192.3404129
+},
+"Practiced Combo": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PracticedComboSupport.webp",
+"ts": 1796720192.3404129
+},
+"Pragmatism": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 52, 31 Str, 31 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism.webp",
+"ts": 1796720192.3404129
+},
+"Profanity II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ProfanitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Projectile Acceleration I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Projectile Acceleration II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Projectile Acceleration III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Projectile Deceleration I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SlowerProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Projectile Deceleration II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SlowerProjectilesSupport.webp",
+"ts": 1796720192.3404129
+},
+"Prolonged Electrocution": {
+"ts": 1796720192.3404129
+},
+"Punch Through": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PunchThroughSupport.webp",
+"ts": 1796720192.3404129
+},
+"Puppet Master I": {
+"ts": 1796720192.3404129
+},
+"Puppet Master II": {
+"ts": 1796720192.3404129
+},
+"Pursuit III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PursuitSupport.webp",
+"ts": 1796720192.3404129
+},
+"Quatl's Molt": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 36, 59 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/QuatlsMolt.webp",
+"ts": 1796720192.3404129
+},
+"Quench": {
+"ts": 1796720192.3404129
+},
+"Radiant Grief": {
+"cls": "Helmets",
+"req": "Level 16, 25 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Radiant Grief",
+"ts": 1796720192.3404129
+},
+"Raging Cry": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RagingCrySupport.webp",
+"ts": 1796720192.3404129
+},
+"Raging Spirits": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReservationRaginSpirits.webp",
+"ts": 1796720192.3404129
+},
+"Rain of Arrows": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerRainOfArrowsSkill.webp",
+"ts": 1796720192.3404129
+},
+"Rain of Steel": {
+"ts": 1796720192.3404129
+},
+"Rake": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHunt.webp",
+"ts": 1796720192.3404129
+},
+"Rakiata's Flow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Rakiata.webp",
+"ts": 1796720192.3404129
+},
+"Rampage": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearRampage.webp",
+"ts": 1796720192.3404129
+},
+"Rapid Attacks II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterAttack.webp",
+"ts": 1796720192.3404129
+},
+"Rapid Attacks III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterAttack.webp",
+"ts": 1796720192.3404129
+},
+"Rapid Shot": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotIncendiary.webp",
+"ts": 1796720192.3404129
+},
+"Ratha's Assault": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Azadian.webp",
+"ts": 1796720192.3404129
+},
+"Rathpith Globe": {
+"cls": "Foci",
+"color": null,
+"req": "Level 75, 107 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/RathpithGlobe.webp",
+"ts": 1796720192.3404129
+},
+"Ravenous Swarm": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchRavenousSwarm.webp",
+"ts": 1796720192.3404129
+},
+"Reach of Night": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Rearm I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RearmSupport.webp",
+"ts": 1796720192.3404129
+},
+"Rearm II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RearmSupport.webp",
+"ts": 1796720192.3404129
+},
+"Redbeak": {
+"cls": "One Hand Swords",
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Redbeak",
+"ts": 1796720192.3404129
+},
+"Redemption": {
+"cls": "Crossbows",
+"color": null,
+"req": "Level 65, 114 Str, 63 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheRedemption.webp",
+"ts": 1796720192.3404129
+},
+"Redflare Conduit": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 33, 31 Dex, 31 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/RedflareConduit.webp",
+"ts": 1796720192.3404129
+},
+"Refraction III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TemperedValourSupport.webp",
+"ts": 1796720192.3404129
+},
+"Refutation": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp",
+"ts": 1796720192.3404129
+},
+"Reinforced Totems I and II": {
+"ts": 1796720192.3404129
+},
+"Reins of the Lord": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Remnant Potency I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InterludeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Remnant Potency II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InterludeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Remnant Potency III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InterludeSupport.webp",
+"ts": 1796720192.3404129
+},
+"Remnants of Kalguur": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
+"ts": 1796720192.3404129
+},
+"Rending Apex": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ApexBoostSupport.webp",
+"ts": 1796720192.3404129
+},
+"Rending Dash": {
+"ts": 1796720192.3404129
+},
+"Reprieve": {
+"ts": 1796720192.3404129
+},
+"Repulsion": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp",
+"ts": 1796720192.3404129
+},
+"Requiem": {
+"color": null,
+"req": "",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RequiemChargeSkillCrossbow.webp",
+"ts": 1796720192.3404129
+},
+"Resilient Shades I": {
+"ts": 1796720192.3404129
+},
+"Resilient Shades II": {
+"ts": 1796720192.3404129
+},
+"Retaliate I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SteelyNerveSupport.webp",
+"ts": 1796720192.3404129
+},
+"Retaliate II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SteelyNerveSupport.webp",
+"ts": 1796720192.3404129
+},
+"Retreat III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RetreatingAssaultSupport.webp",
+"ts": 1796720192.3404129
+},
+"Revered Resin": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 8",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ReveredResin.webp",
+"ts": 1796720192.3404129
+},
+"Reverie": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 28, 26 Str, 26 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/HuskOfDreams.webp",
+"ts": 1796720192.3404129
+},
+"Ricochet I": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TerrainChainSupport.webp",
+"ts": 1796720192.3404129
+},
+"Ricochet II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TerrainChainSupport.webp",
+"ts": 1796720192.3404129
+},
+"Rip": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/RipSupport.webp",
+"ts": 1796720192.3404129
+},
+"Riptide": {
+"cls": "Spears",
+"req": "Level 51, 29 Str, 71 Dex, 50 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Rising Tempest": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TempestTempoSupport.webp",
+"ts": 1796720192.3404129
+},
+"Rolling Magma": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidRollingMagma.webp",
+"ts": 1796720192.3404129
+},
+"Rolling Slam": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteDoubleSlam.webp",
+"ts": 1796720192.3404129
+},
+"Rondel of Fragility": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 14",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/RondelOfFragility.webp",
+"ts": 1796720192.3404129
+},
+"Runeseeker's Call": {
+"cls": "Wands",
+"color": null,
+"req": "Level 65, 114 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.webp",
+"ts": 1796720192.3404129
+},
+"Ryslatha's Coil": {
+"cls": "Belts",
+"color": null,
+"req": "Level 31",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/RyslathasCoil.webp",
+"ts": 1796720192.3404129
+},
+"Sable Edge": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Sacred Flame": {
+"cls": "Sceptres",
+"color": null,
+"req": "Level 55, 17 Str, 38 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/SacredFlame.webp",
+"ts": 1796720192.3404129
+},
+"Sand Scour": {
+"ts": 1796720192.3404129
+},
+"Sandblast": {
+"src": "seed/SkillIcons/Sandblast",
+"ts": 1796720192.3404129
+},
+"Sandstorm": {
+"ts": 1796720192.3404129
+},
+"Scrap Collector": {
+"ts": 1796720192.3404129
+},
+"Screamcatcher": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Searing Flame I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SearingFlameSupport.webp",
+"ts": 1796720192.3404129
+},
+"Searing Flame II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SearingFlameSupport.webp",
+"ts": 1796720192.3404129
+},
+"Searing Flame III": {
+"ts": 1796720192.3404129
+},
+"Second Wind I, II, and III": {
+"ts": 1796720192.3404129
+},
+"Seed of Cataclysm": {
+"cls": "Rings",
+"color": null,
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/SeedOfCataclysm.webp",
+"ts": 1796720192.3404129
+},
+"Seething Metal": {
+"ts": 1796720192.3404129
+},
+"Selfless Remnants": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FigureheadSupport.webp",
+"ts": 1796720192.3404129
+},
+"Serpent's Egg": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 35",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/TheSerpentsEgg.webp",
+"ts": 1796720192.3404129
+},
+"Seven-League Step": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Sevira's Devotion": {
+"ts": 1796720192.3404129
+},
+"Sevira's Malice": {
+"ts": 1796720192.3404129
+},
+"Shadow Assault": {
+"ts": 1796720192.3404129
+},
+"Shadow Extraction": {
+"ts": 1796720192.3404129
+},
+"Sharpened Blades": {
+"ts": 1796720192.3404129
+},
+"Shattered Moon": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Shattering Concoction": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionColdSkill.webp",
+"ts": 1796720192.3404129
+},
+"Shattering Parry": {
+"ts": 1796720192.3404129
+},
+"Shield Wall": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldWall.webp",
+"ts": 1796720192.3404129
+},
+"Shiversting": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Shock and Awe": {
+"ts": 1796720192.3404129
+},
+"Shockburst Rounds": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotStormblast.webp",
+"ts": 1796720192.3404129
+},
+"Shockchain Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockchainSkill.webp",
+"ts": 1796720192.3404129
+},
+"Shockwave Totem": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShockwaveTotem.webp",
+"ts": 1796720192.3404129
+},
+"Shroud": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmbushIcon.webp",
+"ts": 1796720192.3404129
+},
+"Siege Ballista": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercArtilleryBallista.webp",
+"ts": 1796720192.3404129
+},
+"Siegebreaker": {
+"cls": "Belts",
+"req": "Level 50",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Sigil of Power": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SigilofPowerWeaponSkill.webp",
+"ts": 1796720192.3404129
+},
+"Silas' Hunger": {
+"ts": 1796720192.3404129
+},
+"Siphoning Strike": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkSiphoningStrike.webp",
+"ts": 1796720192.3404129
+},
+"Sitting Duck": {
+"src": "seed/SkillIcons/Sitting Duck",
+"ts": 1796720192.3404129
+},
+"Skeletal Arsonist": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArsonistSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skeletal Brute": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBruteSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skeletal Cleric": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchClericSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skeletal Frost Mage": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFrostSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skeletal Reaver": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReaverSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skeletal Snipers": {
+"ts": 1796720192.3404129
+},
+"Skeletal Storm Mage": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchStormSkeleton.webp",
+"ts": 1796720192.3404129
+},
+"Skewer": {
+"ts": 1796720192.3404129
+},
+"Skitterbots": {
+"src": "seed/SkillIcons/Skitterbots",
+"ts": 1796720192.3404129
+},
+"Skittering Stone I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SkitteringStone.webp",
+"ts": 1796720192.3404129
+},
+"Skittering Stone II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SkitteringStone.webp",
+"ts": 1796720192.3404129
+},
+"Skyfall": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp",
+"ts": 1796720192.3404129
+},
+"Slicing Winds": {
+"ts": 1796720192.3404129
+},
+"Snap": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressColdSnap.webp",
+"ts": 1796720192.3404129
+},
+"Snipe": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSnipeShotArrow.webp",
+"ts": 1796720192.3404129
+},
+"Sniper's Mark": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/projectileweakness.webp",
+"ts": 1796720192.3404129
+},
+"Solerai's Radiance": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Solerai's Spite": {
+"ts": 1796720192.3404129
+},
+"Sorrowshroud": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Soul Extraction": {
+"ts": 1796720192.3404129
+},
+"Soul Rend": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Soulrend.webp",
+"ts": 1796720192.3404129
+},
+"Spark": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSpark.webp",
+"ts": 1796720192.3404129
+},
+"Spear of Solaris Skill": {
+"ts": 1796720192.3404129
+},
+"Spearfield": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressSpearField.webp",
+"ts": 1796720192.3404129
+},
+"Spectral Staggershot": {
+"ts": 1796720192.3404129
+},
+"Spectral Twinshot": {
+"ts": 1796720192.3404129
+},
+"Spectral Volley": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SpectralArrowsSupport.webp",
+"ts": 1796720192.3404129
+},
+"Spell Totem": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidSpellTotem.webp",
+"ts": 1796720192.3404129
+},
+"Spinehail": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Spiral Volley": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSpiralVolleySkill.webp",
+"ts": 1796720192.3404129
+},
+"Spirit Of The Bear": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Boar": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Cat": {
+"src": "seed/SkillIcons/Spirit Of The Cat",
+"ts": 1796720192.3404129
+},
+"Spirit Of The Owl": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Ox": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Primate": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Serpent": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Stag": {
+"ts": 1796720192.3404129
+},
+"Spirit Of The Wolf": {
+"ts": 1796720192.3404129
+},
+"Spirits of Solerai": {
+"ts": 1796720192.3404129
+},
+"Splinter Totem I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+"ts": 1796720192.3404129
+},
+"Splinter Totem II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+"ts": 1796720192.3404129
+},
+"Splintering Ice": {
+"ts": 1796720192.3404129
+},
+"Stalwart Ode": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Stampede": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteStampede.webp",
+"ts": 1796720192.3404129
+},
+"Stoicism I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/NoFearSupport.webp",
+"ts": 1796720192.3404129
+},
+"Stoicism II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/NoFearSupport.webp",
+"ts": 1796720192.3404129
+},
+"Stomping Ground": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StompingGroundSupport.webp",
+"ts": 1796720192.3404129
+},
+"Stone of Lazhwar": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 8",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/StoneOfLazhwar.webp",
+"ts": 1796720192.3404129
+},
+"Storm Lance": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressOverchargedSpear.webp",
+"ts": 1796720192.3404129
+},
+"Storm Wave": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkStormWave.webp",
+"ts": 1796720192.3404129
+},
+"Stormblast Bolts": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadeStormblast.webp",
+"ts": 1796720192.3404129
+},
+"Stormcaller Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockingArrow.webp",
+"ts": 1796720192.3404129
+},
+"Stormfire": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StormfireSupport.webp",
+"ts": 1796720192.3404129
+},
+"Streamlined Rounds": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AutoShotgunSupport.webp",
+"ts": 1796720192.3404129
+},
+"Stun III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/OverpowerSupport.webp",
+"ts": 1796720192.3404129
+},
+"Styrn's Mountain": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsLegacy.webp",
+"ts": 1796720192.3404129
+},
+"Sunder": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSunder.webp",
+"ts": 1796720192.3404129
+},
+"Supercharged Slam": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSuperchargedSlam.webp",
+"ts": 1796720192.3404129
+},
+"Supercritical": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/IncreasedCritDamageSupport.webp",
+"ts": 1796720192.3404129
+},
+"Surefooted Sigil": {
+"cls": "Amulets",
+"color": null,
+"req": "Level 8",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/SurefootedSigil.webp",
+"ts": 1796720192.3404129
+},
+"Swift Affliction I and II": {
+"ts": 1796720192.3404129
+},
+"Swift Affliction III": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SwiftAfflictionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Syzygy": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SyzygySupport.webp",
+"ts": 1796720192.3404129
+},
+"Tangletongue": {
+"cls": "Spears",
+"color": null,
+"req": "Level 26, 17 Str, 38 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/Tangletongue.webp",
+"ts": 1796720192.3404129
+},
+"Tasalio's Rhythm": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageTasalio.webp",
+"ts": 1796720192.3404129
+},
+"Tectonic Slams": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CascadingSlams.webp",
+"ts": 1796720192.3404129
+},
+"Tempest Bell": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestBell.webp",
+"ts": 1796720192.3404129
+},
+"Tempest Flurry": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestFlurry.webp",
+"ts": 1796720192.3404129
+},
+"Temporal Chains": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/temporalchains.webp",
+"ts": 1796720192.3404129
+},
+"The Adorned": {
+"cls": "Jewels",
+"color": null,
+"req": "",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/TrialmasterJewel.webp",
+"ts": 1796720192.3404129
+},
+"The Auspex": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 65, 242 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/The%20Auspex.webp",
+"ts": 1796720192.3404129
+},
+"The Belly of the Beast": {
+"cls": "Body Armours",
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Brass Dome": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 58, 92 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/BrassDome.webp",
+"ts": 1796720192.3404129
+},
+"The Celestial Brace": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Dancing Mirage": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 28, 26 Dex, 26 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.webp",
+"ts": 1796720192.3404129
+},
+"The Flame of Hope": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Hallowed Monarch": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Honoured Dead": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Infinite Pursuit": {
+"cls": "Boots",
+"color": null,
+"req": "Level 16, 23 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/TheInfinitePursuit.webp",
+"ts": 1796720192.3404129
+},
+"The Knight-errant": {
+"cls": "Boots",
+"color": null,
+"req": "Level 6, 7 Str, 7 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/KnightErrant.webp",
+"ts": 1796720192.3404129
+},
+"The Last Lament": {
+"cls": "Crossbows",
+"color": null,
+"req": "Level 77, 89 Str, 89 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheGrandDesign.webp",
+"ts": 1796720192.3404129
+},
+"The Leviathan": {
+"cls": "Body Armours",
+"req": "Level 50, 80 Str",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Ordained": {
+"cls": "Spears",
+"color": null,
+"req": "Level 79, 68 Str, 109 Dex",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/TheOrdained.webp",
+"ts": 1796720192.3404129
+},
+"The River": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Sands of Time": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Sentry": {
+"cls": "Quarterstaves",
+"color": null,
+"req": "Level 11, 18 Dex, 9 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/TheSentry.webp",
+"ts": 1796720192.3404129
+},
+"The Taming": {
+"cls": "Rings",
+"color": null,
+"req": "Level 42",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TheTaming.webp",
+"ts": 1796720192.3404129
+},
+"The Thaumic Draw": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Unborn Lich": {
+"cls": "Staves",
+"color": null,
+"req": "Level 65, 114 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/KulemaksBirth.webp",
+"ts": 1796720192.3404129
+},
+"The Wanderer": {
+"cls": "Body Armours",
+"req": "Level 1",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"The Watcher in the Dark": {
+"cls": "Staves",
+"req": "Level 65, 114 Int",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Thrashing Vines": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidAwakenedForest.webp",
+"ts": 1796720192.3404129
+},
+"Thrill of the Kill": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+"ts": 1796720192.3404129
+},
+"Thrill of the Kill II": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+"ts": 1796720192.3404129
+},
+"Thunderous Leap": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderousLeapSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Thunderstep": {
+"cls": "Boots",
+"req": "Level 28, 39 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Thunderstep",
+"ts": 1796720192.3404129
+},
+"Thunderstorm": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningStormSkill.webp",
+"ts": 1796720192.3404129
+},
+"Tidebreaker": {
+"cls": "Two Hand Maces",
+"color": null,
+"req": "Level 45, 80 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Tidebreaker.webp",
+"ts": 1796720192.3404129
+},
+"Tireless": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TirelessSupport.webp",
+"ts": 1796720192.3404129
+},
+"Titanrot Cataphract": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 20, 34 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TitanrotCataphract.webp",
+"ts": 1796720192.3404129
+},
+"Torchoak Step": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Tornado": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidTornado.webp",
+"ts": 1796720192.3404129
+},
+"Toxic Domain": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerToxicDomain.webp",
+"ts": 1796720192.3404129
+},
+"Toxic Growth": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBloomSkill.webp",
+"ts": 1796720192.3404129
+},
+"Trail of Caltrops": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CaltropsOnDodgeSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Trampletoe": {
+"cls": "Boots",
+"color": null,
+"req": "Level 27, 57 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Trampletoe.webp",
+"ts": 1796720192.3404129
+},
+"Treefingers": {
+"cls": "Gloves",
+"color": null,
+"req": "Level 11, 16 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Treefingers.webp",
+"ts": 1796720192.3404129
+},
+"Twisted Empyrean": {
+"cls": "Two Hand Maces",
+"color": null,
+"req": "Level 70, 163 Str",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/SpiderVerisiumMaul.webp",
+"ts": 1796720192.3404129
+},
+"Twister": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwisterSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Uhtred's Constellation": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UhtredsConstellation.webp",
+"ts": 1796720192.3404129
+},
+"Uhtred's Rite": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UthredsChalice.webp",
+"ts": 1796720192.3404129
+},
+"Umbilicus Immortalis": {
+"cls": "Belts",
+"color": null,
+"req": "Level 24",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/UmbilicusImmortalis.webp",
+"ts": 1796720192.3404129
+},
+"Unearth": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchUnearth.webp",
+"ts": 1796720192.3404129
+},
+"Unstable Ground": {
+"ts": 1796720192.3404129
+},
+"Upheaval II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/UpheavalSupport.webp",
+"ts": 1796720192.3404129
+},
+"Upwelling I and II": {
+"ts": 1796720192.3404129
+},
+"Urgent Totems III": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/TotemPlacementSpeedSupport.webp",
+"ts": 1796720192.3404129
+},
+"Uul Netol's Embrace": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUulNetol.webp",
+"ts": 1796720192.3404129
+},
+"Vampirism": {
+"ts": 1796720192.3404129
+},
+"Vanguard I": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/GuardonStunSupport.webp",
+"ts": 1796720192.3404129
+},
+"Vanguard II": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/GuardonStunSupport.webp",
+"ts": 1796720192.3404129
+},
+"Vaulting Impact": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkVaultingImpact.webp",
+"ts": 1796720192.3404129
+},
+"Venopuncture": {
+"cls": "Rings",
+"color": null,
+"req": "Level 36",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Venopuncture.webp",
+"ts": 1796720192.3404129
+},
+"Vile Communion": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Vine Arrow": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonVineArrowSkill.webp",
+"ts": 1796720192.3404129
+},
+"Viper Strike": {
+"src": "seed/SkillIcons/Viper Strike",
+"ts": 1796720192.3404129
+},
+"Viper's Bite": {
+"ts": 1796720192.3404129
+},
+"Viridi's Lead": {
+"ts": 1796720192.3404129
+},
+"Volatile Shades": {
+"ts": 1796720192.3404129
+},
+"Volatility": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/InstabilitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Volcanic Eruption": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/VolcanicEruptionSupport.webp",
+"ts": 1796720192.3404129
+},
+"Volcanic Fissure": {
+"color": "red",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteVolcanicFissure.webp",
+"ts": 1796720192.3404129
+},
+"Volcano": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidVolcano.webp",
+"ts": 1796720192.3404129
+},
+"Volt": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/VoltSupport.webp",
+"ts": 1796720192.3404129
+},
+"Voltaic Mark": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShockingMarkSkill.webp",
+"ts": 1796720192.3404129
+},
+"Vorana's Siege": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege.webp",
+"ts": 1796720192.3404129
+},
+"Vow of Noama": {
+"ts": 1796720192.3404129
+},
+"Vulnerability": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/vulnerability.webp",
+"ts": 1796720192.3404129
+},
+"Walking Calamity": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWalkingCalamity.webp",
+"ts": 1796720192.3404129
+},
+"Wardbound Minions": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp",
+"ts": 1796720192.3404129
+},
+"Wave of Frost": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFreezingBackflip.webp",
+"ts": 1796720192.3404129
+},
+"Weaver's Trap": {
+"ts": 1796720192.3404129
+},
+"Whirling Assault": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkWhirlingAssault.webp",
+"ts": 1796720192.3404129
+},
+"Whirling Blades": {
+"src": "seed/SkillIcons/Whirling Blades",
+"ts": 1796720192.3404129
+},
+"Whirling Slash": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressWhirlingSlash.webp",
+"ts": 1796720192.3404129
+},
+"Whirlwind Lance": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindstormLanceSkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Whispers of the Damned": {
+"ts": 1796720192.3404129
+},
+"Wind Blades": {
+"ts": 1796720192.3404129
+},
+"Wind Blast": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGaleStrikeSwing.webp",
+"ts": 1796720192.3404129
+},
+"Wind Dancer": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerWindDancerSkill.webp",
+"ts": 1796720192.3404129
+},
+"Wind Serpent's Fury": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindSerpentsFurySkillIcon.webp",
+"ts": 1796720192.3404129
+},
+"Window of Opportunity II": {
+"color": "green",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/WindowOfOpportunitySupport.webp",
+"ts": 1796720192.3404129
+},
+"Windripper": {
+"cls": "Bows",
+"req": "Level 54, 62 Str, 62 Dex",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Windscream": {
+"cls": "Boots",
+"color": null,
+"req": "Level 33, 45 Int",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Windscream.webp",
+"ts": 1796720192.3404129
+},
+"Wing Blast": {
+"color": null,
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWingBlast.webp",
+"ts": 1796720192.3404129
+},
+"Winter's Bite": {
+"req": "Level 1",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Winter's Bite",
+"ts": 1796720192.3404129
+},
+"Withering Touch": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/WitheringTouchSupport.webp",
+"ts": 1796720192.3404129
+},
+"Worldcutter": {
+"ts": 1796720192.3404129
+},
+"Xibaqua's Rending": {
+"color": "blue",
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageXibaqua.webp",
+"ts": 1796720192.3404129
+},
+"Xoph's Blood": {
+"cls": "Amulets",
+"req": "Level 52",
+"req_current": true,
+"req_ts": 1796722045.2915716,
+"src": "seed/2DItems/Xoph's Blood",
+"ts": 1796720192.3404129
+},
+"Zalatl's Ire": {
+"req_ts": 1796722045.2915716,
+"ts": 1796720192.3404129
+},
+"Zerphi's Serape": {
+"cls": "Body Armours",
+"color": null,
+"req": "Level 39",
+"req_current": false,
+"req_ts": 1796722045.2915716,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/ZerphisSerape.webp",
+"ts": 1796720192.3404129
+}
+}

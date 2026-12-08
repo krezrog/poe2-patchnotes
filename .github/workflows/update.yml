@@ -1,0 +1,72 @@
+name: Update patch notes page
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours (UTC), at :17 to avoid the busy top of the hour
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      force:
+        description: "Rebuild even if nothing changed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write             # commit the rebuilt page and caches
+  pages: write                # publish to GitHub Pages
+  id-token: write             # required by the Pages deploy action
+
+concurrency:
+  group: update-page
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build page
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # optional
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}       # optional
+          SITE_URL: ${{ vars.SITE_URL }}                            # optional, else <user>.github.io/<repo>
+        run: python build/build.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit if the page changed
+        id: commit
+        run: |
+          git config user.name "patchnotes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Update patch notes page"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish to GitHub Pages
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v5
+
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deploy
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/deploy-pages@v4
