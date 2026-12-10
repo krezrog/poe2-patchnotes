@@ -29,6 +29,10 @@
 "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExplosiveGrowth.webp",
 "ts": 1796720192.3404129
 },
+"Acidic Concoction": {
+"src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/FasterAttack.webp",
+"ts": 1796871904.6693826
+},
 "Acrimony": {
 "color": "blue",
 "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/AcrimonySupport.webp",
@@ -82,6 +86,13 @@
 "color": "green",
 "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Monastic.webp",
 "ts": 1796720192.3404129
+},
+"Ako's Answer": {
+"cls": "Quarterstaves",
+"req": "Level 37, 52 Dex, 22 Int",
+"req_current": true,
+"req_ts": 1796871904.6693826,
+"ts": 1796871904.6693826
 },
 "Alchemist's Boon": {
 "color": "green",
@@ -967,6 +978,10 @@
 "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthshatter.webp",
 "ts": 1796720192.3404129
 },
+"Echo of Kalandra": {
+"req_ts": 1796871904.6693826,
+"ts": 1796871904.6693826
+},
 "Echoing Strikes": {
 "ts": 1796815639.9925888
 },
@@ -1192,6 +1207,13 @@
 "req_ts": 1796722045.2915716,
 "src": "seed/2DItems/Ezomyte Peak",
 "ts": 1796720192.3404129
+},
+"Fairgraves' Curse": {
+"req": "Level 45, 80 Dex",
+"req_current": false,
+"req_ts": 1796871904.6693826,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/DealersHand.webp",
+"ts": 1796871904.6693826
 },
 "Falling Thunder": {
 "color": null,
@@ -2532,6 +2554,14 @@
 "src": "seed/2DItems/Redbeak",
 "ts": 1796720192.3404129
 },
+"Redblade Banner": {
+"cls": "Shields",
+"req": "Level 33, 48 Str",
+"req_current": true,
+"req_ts": 1796871904.6693826,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/RedbladeBanner.webp",
+"ts": 1796871904.6693826
+},
 "Redemption": {
 "cls": "Crossbows",
 "color": null,
@@ -2730,6 +2760,9 @@
 "Sand Scour": {
 "ts": 1796815639.9925888
 },
+"Sand and Death": {
+"ts": 1796871904.6693826
+},
 "Sandblast": {
 "src": "seed/SkillIcons/Sandblast",
 "ts": 1796720192.3404129
@@ -2868,6 +2901,13 @@
 },
 "Silas' Hunger": {
 "ts": 1796815639.9925888
+},
+"Silver Wolves Heirloom": {
+"req_ts": 1796871904.6693826,
+"ts": 1796871904.6693826
+},
+"Sin's Lament": {
+"ts": 1796871904.6693826
 },
 "Siphoning Strike": {
 "color": null,
@@ -3240,6 +3280,14 @@
 "req_ts": 1796722045.2915716,
 "src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.webp",
 "ts": 1796720192.3404129
+},
+"The Fallen Formation": {
+"cls": "Body Armours",
+"req": "Level 54, 48 Str, 48 Dex",
+"req_current": true,
+"req_ts": 1796871904.6693826,
+"src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/FallenFormation.webp",
+"ts": 1796871904.6693826
 },
 "The Flame of Hope": {
 "req_ts": 1796815639.9925888,
